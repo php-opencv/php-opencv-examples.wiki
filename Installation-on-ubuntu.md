@@ -20,8 +20,8 @@ apt update && apt install -y pkg-config cmake git php php-dev && \
 git clone https://github.com/opencv/opencv_contrib.git && \
 git clone https://github.com/opencv/opencv.git && \
 cd opencv_contrib && git checkout 3.4 && cd ../opencv && git checkout 3.4 && \
-cd opencv && mkdir build && cd build && \
-cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_TBB=ON -D BUILD_NEW_PYTHON_SUPPORT=ON -D WITH_V4L=ON -D INSTALL_C_EXAMPLES=ON -D INSTALL_PYTHON_EXAMPLES=ON -D BUILD_EXAMPLES=ON -D WITH_QT=OFF -D WITH_OPENGL=ON -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules .. && \
+cd .. && mkdir build && cd build && \
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../opencv_contrib/modules ../opencv && \
 make -j6 && make install && \
 ldconfig && \
 cd ../..  && \
