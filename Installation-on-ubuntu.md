@@ -2,7 +2,7 @@
 ```
 apt update && apt install -y wget && \
 wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_3.4_amd64.deb && dpkg -i opencv_3.4_amd64.deb && rm opencv_3.4_amd64.deb && \
-wget https://raw.githubusercontent.com/php-opencv/php-opencv-examples/master/packages/php-opencv_7.2-3.4_amd64.deb && dpkg -i php-opencv_7.2-3.4_amd64.deb && rm php-opencv_7.2-3.4_amd64.deb && \
+wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_7.2-3.4_amd64.deb && dpkg -i php-opencv_7.2-3.4_amd64.deb && rm php-opencv_7.2-3.4_amd64.deb && \
 echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
 ```
 
