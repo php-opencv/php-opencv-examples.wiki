@@ -41,7 +41,7 @@ echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
 
 #### installation of php-opencv-examples
 ```
-git clone github.com/php-opencv/php-opencv-examples.git && cd php-opencv-examples
+git clone https://github.com/php-opencv/php-opencv-examples.git && cd php-opencv-examples
 ```
 #### start examples
 ```
