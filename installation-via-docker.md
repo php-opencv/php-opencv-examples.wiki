@@ -6,7 +6,7 @@ docker run -it --name php-opencv morozovsk/php-opencv
 ```
 #### 2. install php-opencv-examples into docker (approx. 1 minut)
 ```
-git clone github.com/php-opencv/php-opencv-examples.git && cd php-opencv-examples
+git clone https://github.com/php-opencv/php-opencv-examples.git && cd php-opencv-examples
 ```
 #### 3. start examples  (approx. 1 second)
 ```
